@@ -1,11 +1,6 @@
 {
   "events": [
     {
-      "time": "2026-10-12T16:37:26.829761+00:00",
-      "type": "NO_POSITIONS",
-      "message": "No open positions to monitor"
-    },
-    {
       "time": "2026-10-12T20:06:17.136664+00:00",
       "type": "NO_POSITIONS",
       "message": "No open positions to monitor"
@@ -997,6 +992,11 @@
     },
     {
       "time": "2026-12-02T16:40:11.103251+00:00",
+      "type": "NO_POSITIONS",
+      "message": "No open positions to monitor"
+    },
+    {
+      "time": "2026-12-03T08:46:21.914094+00:00",
       "type": "NO_POSITIONS",
       "message": "No open positions to monitor"
     }
