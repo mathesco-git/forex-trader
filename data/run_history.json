@@ -1,16 +1,6 @@
 {
   "runs": [
     {
-      "time": "2026-12-01T09:47:58.697945+00:00",
-      "action": "monitor",
-      "summary": {
-        "positions_checked": 0,
-        "actions": 0,
-        "closed": 0,
-        "circuit_breaker": false
-      }
-    },
-    {
       "time": "2026-12-02T04:04:44.807462+00:00",
       "action": "monitor",
       "summary": {
@@ -992,6 +982,16 @@
     },
     {
       "time": "2026-12-29T15:40:47.329321+00:00",
+      "action": "monitor",
+      "summary": {
+        "positions_checked": 0,
+        "actions": 0,
+        "closed": 0,
+        "circuit_breaker": false
+      }
+    },
+    {
+      "time": "2026-12-29T18:29:45.026924+00:00",
       "action": "monitor",
       "summary": {
         "positions_checked": 0,
