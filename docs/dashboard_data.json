@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:50:27.033259+00:00",
+  "generated_at": "2027-01-02T01:53:31.847848+00:00",
   "summary": {
     "total_trades": 1,
     "open_positions": 0,
@@ -319,11 +319,6 @@
   "monitoring": {
     "events": [
       {
-        "time": "2026-12-21T23:16:46.872494+00:00",
-        "type": "NO_POSITIONS",
-        "message": "No open positions to monitor"
-      },
-      {
         "time": "2026-12-22T02:36:23.314315+00:00",
         "type": "NO_POSITIONS",
         "message": "No open positions to monitor"
@@ -567,20 +562,15 @@
         "time": "2027-01-01T21:50:27.031471+00:00",
         "type": "NO_POSITIONS",
         "message": "No open positions to monitor"
+      },
+      {
+        "time": "2027-01-02T01:53:31.845665+00:00",
+        "type": "NO_POSITIONS",
+        "message": "No open positions to monitor"
       }
     ]
   },
   "run_history": [
-    {
-      "time": "2026-12-25T01:11:37.700192+00:00",
-      "action": "monitor",
-      "summary": {
-        "positions_checked": 0,
-        "actions": 0,
-        "closed": 0,
-        "circuit_breaker": false
-      }
-    },
     {
       "time": "2026-12-25T14:34:07.583551+00:00",
       "action": "monitor",
@@ -863,6 +853,16 @@
     },
     {
       "time": "2027-01-01T18:43:38.344441+00:00",
+      "action": "monitor",
+      "summary": {
+        "positions_checked": 0,
+        "actions": 0,
+        "closed": 0,
+        "circuit_breaker": false
+      }
+    },
+    {
+      "time": "2027-01-01T21:50:27.034138+00:00",
       "action": "monitor",
       "summary": {
         "positions_checked": 0,
